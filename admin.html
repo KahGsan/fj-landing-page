@@ -1,0 +1,45 @@
+<!DOCTYPE html>
+<html lang="th">
+<head>
+  <meta charset="UTF-8">
+  <meta name="viewport" content="width=device-width, initial-scale=1.0">
+  <title>Admin — FJ</title>
+  <meta name="robots" content="noindex">
+  <link rel="stylesheet" href="style.css">
+</head>
+<body>
+  <header class="site-header">
+    <a class="logo" href="index.html">F<span>J</span></a>
+    <nav>
+      <a href="index.html">หน้าแรก</a>
+      <a href="admin.html">แอดมิน</a>
+    </nav>
+  </header>
+
+  <main class="container">
+    <div class="page-title">
+      <p class="eyebrow">Admin</p>
+      <h1>รายการคำสั่งซื้อ</h1>
+      <p>เรียงจากล่าสุด · ข้อมูลจาก Google Sheet (ออเดอร์ใหม่อาจใช้เวลาประมาณ 5 นาทีกว่าจะขึ้น)</p>
+    </div>
+    <div class="table-wrap">
+      <table id="ordersTable">
+        <thead>
+          <tr>
+            <th>วันเวลา</th>
+            <th>ชื่อลูกค้า</th>
+            <th>เบอร์โทร/Line</th>
+            <th>รายการสินค้า</th>
+            <th>จำนวนเงินรวม</th>
+            <th>หมายเหตุ</th>
+          </tr>
+        </thead>
+        <tbody></tbody>
+      </table>
+    </div>
+  </main>
+
+  <footer class="site-footer">© 2026 FJ Fragrance · Admin<br>จัดทำโดย นายวัชระ มีแทน รหัสนักศึกษา 68035472</footer>
+  <script src="script.js"></script>
+</body>
+</html>

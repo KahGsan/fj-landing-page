@@ -1,0 +1,48 @@
+<!DOCTYPE html>
+<html lang="th">
+<head>
+  <meta charset="UTF-8">
+  <meta name="viewport" content="width=device-width, initial-scale=1.0">
+  <title>สั่งซื้อ — FJ</title>
+  <link rel="stylesheet" href="style.css">
+</head>
+<body>
+  <header class="site-header">
+    <a class="logo" href="index.html">F<span>J</span></a>
+    <nav>
+      <a href="index.html">หน้าแรก</a>
+      <a href="product.html">สินค้า</a>
+      <a href="order.html">สั่งซื้อ</a>
+    </nav>
+  </header>
+
+  <main class="container">
+    <div class="page-title">
+      <p class="eyebrow">Order</p>
+      <h1>สั่งซื้อสินค้า</h1>
+      <p>กรอกข้อมูลด้านล่าง ทีมงาน FJ จะติดต่อกลับเพื่อยืนยันออเดอร์</p>
+    </div>
+    <form id="orderForm" class="form-box">
+      <label for="customerName">ชื่อลูกค้า</label>
+      <input type="text" id="customerName" required autocomplete="name">
+
+      <label for="contact">เบอร์โทร / Line</label>
+      <input type="text" id="contact" required>
+
+      <label for="items">รายการสินค้า</label>
+      <input type="text" id="items" required>
+
+      <label for="total">จำนวนเงินรวม (บาท)</label>
+      <input type="number" id="total" min="0" required>
+
+      <label for="note">หมายเหตุ</label>
+      <textarea id="note" rows="3"></textarea>
+
+      <button type="submit" class="btn">ยืนยันสั่งซื้อ</button>
+    </form>
+  </main>
+
+  <footer class="site-footer">© 2026 FJ Fragrance · A Scent for Every Hour<br>จัดทำโดย นายวัชระ มีแทน รหัสนักศึกษา 68035472</footer>
+  <script src="script.js"></script>
+</body>
+</html>

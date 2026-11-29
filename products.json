@@ -1,0 +1,12 @@
+[
+  { "id": 1, "name": "FJ First Light Body Mist 30ml", "mood": "fresh", "type": "spray", "size": "30ml", "price": 89, "image": "images/fresh.jpg", "description": "ขวดเล็กพกง่าย ความสดชื่นของแสงแรกยามเช้า ลองก่อนรักจริง" },
+  { "id": 2, "name": "FJ First Light Body Mist 100ml", "mood": "fresh", "type": "spray", "size": "100ml", "price": 199, "image": "images/fresh.jpg", "description": "สะอาด โปร่ง เบาสบาย ปลุกความตื่นตัวได้ทุกเช้า" },
+  { "id": 3, "name": "FJ Soft Hug Body Mist 30ml", "mood": "sweet", "type": "spray", "size": "30ml", "price": 89, "image": "images/sweet.jpg", "description": "หวานแผ่ว ๆ เหมือนอ้อมกอดอุ่น ๆ ในขวดเล็กพกพา" },
+  { "id": 4, "name": "FJ Soft Hug Body Mist 100ml", "mood": "sweet", "type": "spray", "size": "100ml", "price": 199, "image": "images/sweet.jpg", "description": "อ่อนโยน น่ารัก อบอุ่นสบายใจตลอดบ่าย" },
+  { "id": 5, "name": "FJ Own the Room Body Mist 30ml", "mood": "confident", "type": "spray", "size": "30ml", "price": 89, "image": "images/confident.jpg", "description": "ความมั่นใจขนาดพกพา พร้อมก่อนเดินเข้าห้องประชุม" },
+  { "id": 6, "name": "FJ Own the Room Body Mist 100ml", "mood": "confident", "type": "spray", "size": "100ml", "price": 199, "image": "images/confident.jpg", "description": "นิ่ง สะอาด ดูดี น่าเชื่อถือ พร้อมเจอผู้คนทั้งวัน" },
+  { "id": 7, "name": "FJ After Dusk Body Mist 30ml", "mood": "romance", "type": "spray", "size": "30ml", "price": 89, "image": "images/romance.jpg", "description": "เสน่ห์ยามค่ำในขวดเล็ก ให้คนข้าง ๆ จดจำ" },
+  { "id": 8, "name": "FJ After Dusk Body Mist 100ml", "mood": "romance", "type": "spray", "size": "100ml", "price": 199, "image": "images/romance.jpg", "description": "อบอุ่น น่าหลงใหล หวานลึกแบบมีเสน่ห์ตลอดคืน" },
+  { "id": 9, "name": "FJ First Light Roll-on", "mood": "fresh", "type": "rollon", "size": "10ml", "price": 149, "image": "images/fresh.jpg", "description": "โรลออนสดชื่น เติมความสะอาดได้ทุกที่ระหว่างวัน" },
+  { "id": 10, "name": "FJ Soft Hug Roll-on", "mood": "sweet", "type": "rollon", "size": "10ml", "price": 149, "image": "images/sweet.jpg", "description": "โรลออนหวานละมุน แตะข้อมือแล้วอุ่นใจทั้งวัน" }
+]
